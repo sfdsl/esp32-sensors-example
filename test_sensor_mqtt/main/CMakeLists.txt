@@ -1,0 +1,16 @@
+idf_component_register(
+    SRCS "main.c" 
+         "sensor/bh1750.c"
+         "sensor/dht11.c"
+         "sensor/PM25.c"
+         "sensor/adc.c"
+         "sensor/uart2.c"
+         "sensor/sensor_task.c"
+         "mqtt/mqtt_task.c"
+         "actuator/actuator_task.c"
+         "actuator/pwmlight.c"
+         "mqtt/simple_wifi_sta.c"   
+    INCLUDE_DIRS "."
+         "sensor"
+         "actuator"
+)
